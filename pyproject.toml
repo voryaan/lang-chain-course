@@ -1,0 +1,44 @@
+[project]
+name = "lang-chain-course"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "", email = "" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "ipywidgets>=8.1.9",
+    "jupyterlab>=4.6.6",
+    "langchain>=1.5.0",
+    "langchain-anthropic>=1.7.10",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.8.1",
+    "langchain-google-genai>=4.4.3",
+    "langchain-google-vertexai>=3.3.0",
+    "langchain-mcp-adapters>=0.3.2",
+    "langchain-model-profiles>=0.0.6",
+    "langchain-openai>=1.8.0",
+    "langchain-tavily>=0.2.18",
+    "langchain-text-splitters>=1.1.3",
+    "langgraph>=1.2.22",
+    "langgraph-api>=0.17.2",
+    "langgraph-cli>=0.4.43",
+    "langsmith>=0.14.17",
+    "mcp>=1.30.0",
+    "pypdf>=7.1.0",
+    "python-dotenv>=1.2.4",
+    "scipy>=1.18.1",
+    "sounddevice>=0.5.6",
+    "tavily>=1.1.0",
+    "tavily-python>=0.8.5",
+    "tqdm>=4.70.1",
+]
+
+[project.scripts]
+lang-chain-course = "lang_chain_course:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
